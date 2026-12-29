@@ -101,6 +101,17 @@ img{max-width:100%}
     .pf-stat:after{content:"";position:absolute;right:-30px;bottom:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(8,121,108,.12),transparent 70%)}
     .pf-stat strong{display:block;color:var(--brand);font:800 clamp(2.4rem,4vw,3.2rem)/1 "Manrope",sans-serif;letter-spacing:-.04em}
     .pf-stat span{display:block;margin-top:10px;color:var(--muted);font-size:.88rem}
+    /* Experiência */
+    .pf-exp{padding:56px 0;border-top:1px solid var(--line);background:#fff}
+    .pf-exp-inner{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+    .pf-exp-years{display:flex;align-items:center;gap:18px}
+    .pf-exp-years strong{color:var(--brand);font:800 clamp(3.4rem,6vw,4.8rem)/.9 "Manrope",sans-serif;letter-spacing:-.05em}
+    .pf-exp-years span{max-width:210px;color:var(--ink);font:800 1.05rem/1.3 "Manrope",sans-serif}
+    .pf-exp-copy p{margin:0 0 18px;color:var(--muted);font-size:1rem}
+    .pf-tools{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+    .pf-tools li{padding:10px 18px;border:1px solid var(--line-strong);border-radius:12px;background:var(--wash);color:var(--ink);font:800 .95rem "Manrope",sans-serif;transition:border-color .3s,transform .3s,color .3s}
+    .pf-tools li:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+    @media(max-width:900px){.pf-exp-inner{grid-template-columns:1fr;gap:24px}}
     /* Sticky category nav */
     .pf-nav{position:sticky;top:var(--hh);z-index:25;background:rgba(255,255,255,.86);border-bottom:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
     .pf-nav-inner{position:relative;display:flex;gap:6px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
@@ -219,6 +230,8 @@ img{max-width:100%}
   <header class="site-header"><div class="container nav"><div class="pf-brand"><img src="logo.png" alt="AutomaLeads" width="600" height="200" fetchpriority="high"><small>automaleads.com</small></div><span class="pf-brand-sub">Sites · Sistemas · Automação</span></div></header>
   <main id="conteudo">
     <section class="hero pf-hero"><div class="container"><div class="hero-grid"><div class="hero-copy reveal"><span class="eyebrow">Portfólio</span><h1>Projetos que já estão<br><em>no ar.</em></h1><p class="pf-author"><strong>Luiz Henrique</strong> · Desenvolvedor e fundador da AutomaLeads</p><p>Uma seleção de sites, lojas virtuais, automações com WhatsApp API oficial, gestão de Instagram e sistemas web sob medida. Parte dos projetos não aparece aqui por confidencialidade com os clientes.</p></div><div class="pf-stats reveal"><div class="pf-stat"><strong>Web</strong><span>sites institucionais, de reservas e lojas virtuais</span></div><div class="pf-stat"><strong>ERP</strong><span>sistemas de gestão, pedidos, estoque e notas fiscais</span></div><div class="pf-stat"><strong>IA</strong><span>agentes de atendimento na API oficial do WhatsApp</span></div><div class="pf-stat"><strong>360°</strong><span>do Instagram à automação do atendimento e das vendas</span></div></div></div></div></section>
+
+    <section class="pf-exp" aria-label="Experiência"><div class="container pf-exp-inner reveal"><div class="pf-exp-years"><strong>+6</strong><span>anos de experiência em integrações e operação comercial</span></div><div class="pf-exp-copy"><p>Implantação, integração e automação das ferramentas comerciais mais usadas do mercado, conectando marketing, atendimento, vendas e sistemas de gestão.</p><ul class="pf-tools" aria-label="Ferramentas"><li>RD Station</li><li>Kommo CRM</li><li>SalesBot</li><li>WhatsApp API oficial</li><li>n8n</li></ul></div></div></section>
 
     <nav class="pf-nav" aria-label="Categorias do portfólio"><div class="container"><div class="pf-nav-inner"><span class="pf-nav-pill" aria-hidden="true"></span><a href="#sites">Sites</a><a href="#sistemas">Sistemas sob medida</a><a href="#automacao">Automação e WhatsApp</a><a href="#loja">Loja virtual</a><a href="#instagram">Instagram</a></div></div><span class="pf-progress" aria-hidden="true"></span></nav>
 
